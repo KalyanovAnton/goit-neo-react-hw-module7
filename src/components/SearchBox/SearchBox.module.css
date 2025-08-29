@@ -1,0 +1,25 @@
+.search{
+    margin-top: 20px;
+}
+
+.searchText{
+    font-size: 20px;
+    font-weight: 550;
+}
+
+.searchInput {
+  margin-bottom: 20px;
+  padding: 12px 14px;
+  width: 250px;
+  height: 4px;
+  border: 1px solid gray;
+  border-radius: 30px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+
+
+p {
+    margin: 0;
+}

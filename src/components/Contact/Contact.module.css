@@ -1,0 +1,9 @@
+.listItem{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    border: 1px solid black;
+    border-radius: 6px;
+    padding: 13px 6px;
+    width: 250px;
+}

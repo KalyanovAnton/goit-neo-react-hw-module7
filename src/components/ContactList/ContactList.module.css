@@ -1,0 +1,13 @@
+.list{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.listItem{
+    display: flex;
+    flex-direction: row;
+
+}

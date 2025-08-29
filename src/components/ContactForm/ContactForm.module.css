@@ -1,0 +1,33 @@
+.form{
+    border: 1px solid black;
+    width: 250px;
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.formName{
+    display: flex;
+    flex-direction: column;
+    padding: 5px;
+    gap: 5px;
+}
+
+.errorColor{
+    color: red;
+}
+
+.addBtn{
+    display: block;
+    margin: 0 auto;
+    margin-top: 16px;
+}
+
+.formInput{
+  width: 200px;
+  padding: 12px 14px;
+  height: 2px;
+  border: 1px solid gray;
+  border-radius: 30px;
+  font-size: 14px;
+  line-height: 1.5;
+}
